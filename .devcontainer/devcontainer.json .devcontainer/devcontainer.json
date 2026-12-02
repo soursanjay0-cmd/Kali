@@ -1,0 +1,5 @@
+{
+  "name": "Kali",
+  "image": "kalilinux/kali-rolling",
+  "postCreateCommand": "apt update && apt install -y net-tools iproute2 iputils-ping nmap"
+}
