@@ -1,5 +1,9 @@
 {
   "name": "Kali",
   "image": "kalilinux/kali-rolling",
-  "postCreateCommand": "apt update && apt install -y net-tools iproute2 iputils-ping nmap"
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "postCreateCommand": "apt update && apt install -y kali-linux-headless net-tools iproute2 iputils-ping"
 }
