@@ -1,19 +1,10 @@
 {
   "name": "Kali",
   "image": "kalilinux/kali-rolling",
-  "features": {
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
-  },
-  "forwardPorts": [6080],
-  "postCreateCommand": "apt update && apt install -y kali-linux-headless net-tools iproute2 iputils-ping"
+  "overrideCommand": true,
+  "remoteUser": "root",
+  "postCreateCommand": "apt update && apt install -y sudo net-tools iproute2 iputils-ping kali-linux-headless"
 }
-{
-  "name": "Desktop",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
-  },
-  "forwardPorts": [6080]
-}
+
 
 
