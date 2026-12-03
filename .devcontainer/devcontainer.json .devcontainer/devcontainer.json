@@ -7,3 +7,13 @@
   "forwardPorts": [6080],
   "postCreateCommand": "apt update && apt install -y kali-linux-headless net-tools iproute2 iputils-ping"
 }
+{
+  "name": "Desktop",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080]
+}
+
+
